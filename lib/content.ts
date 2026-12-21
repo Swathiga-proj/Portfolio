@@ -1,7 +1,7 @@
 export const profile = {
   name: "Swathiga",
   linkedin: "https://www.linkedin.com/in/swathiga-b-0a54b2157",
-  resume: "https://57108228-8895-40b7-90ac-ffe06cfbb2cb.filesusr.com/ugd/4d683e_d860bc40e0934131a72f7dc4233234dd.pdf",
+  resume: "/Swathiga_B_Backend_Engineer.pdf",
 };
 export type Project = { name: string; category: string; highlights: string[]; tags: string[]; url?: string; image?: string; logo?: boolean; color: string; number: string; platform?: string; };
 export const projects: Project[] = [
