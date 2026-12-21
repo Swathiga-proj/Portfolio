@@ -19,3 +19,15 @@
 .backend-focus{background:#10283a;color:#fff;padding:42px;border-radius:20px;min-width:0}.backend-focus h2{font-size:clamp(32px,3vw,44px);margin:28px 0}.backend-focus ol{list-style:none;padding:0;margin:0 0 28px;counter-reset:stage}.backend-focus li{border-top:1px solid #ffffff35;padding:18px 0}.backend-focus li b{display:block;font-size:18px;color:#79d6b5}.backend-focus li span{font-size:15px}.backend-focus .eyebrow{font-size:12px}.backend-focus .text-link{color:#fff}.article-figure{margin:28px 0}.article-figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}.article-figure figcaption{font-size:14px;line-height:1.6;color:var(--muted);margin-top:10px}@media(max-width:700px){.backend-focus{padding:28px}.hero-copy .intro{line-height:1.7}.expertise-bar{flex-wrap:wrap}}
 
 .hackathon-feature+.hackathon-feature{margin-top:64px}.hackathon-article-link{display:table;margin-top:20px}.hackathon-visual strong{font-size:clamp(36px,5vw,62px)}
+
+.highlights {
+  margin: 1rem 0;
+  padding-inline-start: 1.2rem;
+  list-style: disc;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+.highlights li { padding-inline-start: 0.25rem; }
+.highlights li + li { margin-top: 0.6rem; }
+.highlights li::marker { color: var(--blue); }
