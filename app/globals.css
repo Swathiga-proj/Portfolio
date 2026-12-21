@@ -31,3 +31,8 @@
 .highlights li { padding-inline-start: 0.25rem; }
 .highlights li + li { margin-top: 0.6rem; }
 .highlights li::marker { color: var(--blue); }
+
+.project-demo {margin-top: 1.25rem}
+.project-demo summary {cursor: pointer; color: var(--blue); font-weight: 600}
+.project-demo video {display:block; width:100%; aspect-ratio:16/9; border-radius:12px; background:#09192e; margin-top:1rem}
+.project-demo p {font-size: .85rem; color:var(--muted); margin-top:.5rem}
